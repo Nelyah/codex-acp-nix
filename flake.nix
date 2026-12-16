@@ -7,9 +7,9 @@
     self,
     nixpkgs,
   }: let
-    version = "2.15.0";
-    srcHash = "sha256-194ONAvIx8+gZzqThQq4RJgNX7SAWz4+GfE9QUx+JrI=";
-    npmDepsHash = "sha256-LDhsfFgNWxV/rhFxDLpMwB19k9H0K83Z5UVrqK9hS0o=";
+    version = "2.16.0";
+    srcHash = "sha256-cOgsCHgUnJqVRF+5oGwS/OXMaUd3qkcSoPPmZnohPAI=";
+    npmDepsHash = "sha256-X/GsVNJuaasyvit9rzEXDFjvMPXYjZumARPWLDdmiVA=";
     supportedSystems = [
       "x86_64-linux"
       "aarch64-linux"
